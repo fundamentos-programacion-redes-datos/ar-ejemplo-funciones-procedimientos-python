@@ -84,4 +84,4 @@ if __name__ == "__main__":
         if opcion == 2:
             obtener_docentes()
         else:
-            print("Opción correcto")
+            print("Opción incorrecta")
